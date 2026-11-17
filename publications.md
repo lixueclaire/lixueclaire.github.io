@@ -28,6 +28,10 @@ ServeGen: Workload Characterization and Generation of Large Language Model Servi
 Yuxing Xiang, **Xue Li**{: .me}, Kun Qian, Yan Zhang, Wenyuan Yu, Ennan Zhai, Xin Jin, Jingren Zhou.\
 USENIX Symposium on Networked Systems Design and Implementation (**NSDI '26**{: .venue}).
 
+Lean: Saving OSS Network Cost by Application-Infrastructure Coordination.*Best Paper Award*{: .badge .badge-champ}\
+Qiankun Yue, Kun Qian, Jiashi Lu, **Xue Li**{: .me}, Qingchao Luo, Weibin Yan, Zhihong Li, Jianyao Sun, Junping Liang, Yuyao Chen, Liefeng Rong, Jing Zhang, Ensheng Xu, Boyu Ying, Fanghu Zheng, Guangren Chai, Erci Xu, Yuanchao Su, Dennis Cai.\
+The 2026 ACM SIGOPS Annual Technical Conference (**ATC '26**{: .venue}).
+
 Amoeba: Runtime Tensor Parallel Transformation for LLM Inference Services.*Best Paper Nomination*{: .badge .badge-champ}\
 Haoyu Chen, **Xue Li**{: .me}, Kun Qian, Yu Guan, Jin Zhao, Xin Wang.\
 ACM/IEEE Design Automation Conference (**DAC '26**{: .venue}).
@@ -43,10 +47,6 @@ ACM International Symposium on High-Performance Parallel and Distributed Computi
 StriaTrace: Efficient Tracing and Diagnosis for Online LLM Inference.\
 Haonan Wu, Yanqing Chen, Kun Qian, **Xue Li**{: .me}, Erci Xu, Ennan Zhai, Wenyuan Yu, Jingren Zhou.\
 USENIX Symposium on Operating Systems Design and Implementation (**OSDI '26**{: .venue}).
-
-Lean: Saving OSS Network Cost by Application-Infrastructure Coordination.\
-Qiankun Yue, Kun Qian, Jiashi Lu, **Xue Li**{: .me}, Qingchao Luo, Weibin Yan, Zhihong Li, Jianyao Sun, Junping Liang, Yuyao Chen, Liefeng Rong, Jing Zhang, Ensheng Xu, Boyu Ying, Fanghu Zheng, Guangren Chai, Erci Xu, Yuanchao Su, Dennis Cai.\
-The 2026 ACM SIGOPS Annual Technical Conference (**ATC '26**{: .venue}).
 
 Come Hell or Still Water: Alleviating Tail Latency in Cloud Block Store.\
 Chaolei Hu, Kun Qian, Erci Xu, Yifan Shen, Haoran Zhang, **Xue Li**{: .me}, Yuesheng Gu, Shu Ma, Lingjun Zhu, Fengyuan Ren, Ennan Zhai.\

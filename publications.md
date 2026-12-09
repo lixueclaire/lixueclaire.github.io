@@ -18,6 +18,14 @@ Ananke: Performance and Power Modeling for Prefill-Decode Disaggregated LLM Serv
 Yan Zhang, **Xue Li**{: .me}, Kun Qian, Yuxing Xiang, Wenyuan Yu, Xin Jin.\
 ACM SIGPLAN Symposium on Principles and Practice of Parallel Programming (**PPoPP '27**{: .venue}).
 
+Machaon: Efficient Link Error Diagnosis and Repair in LLM Training Data Centers.\
+Kun Qian, Zhilong Zheng, Yichi Xu, Liang Chen, **Xue Li**{: .me}, Cong Luo, Xiao Kong, Chunxiao Wang, Zhicheng Wang, Qi Zhou, Zihan Zhao, Erci Xu, Chao Wang, Ennan Zhai, Dennis Cai.\
+USENIX Symposium on Networked Systems Design and Implementation (**NSDI '27**{: .venue}).
+
+Aletheia: Actionable Diagnosis for LLM Training Slowdowns.\
+Yibo Xiao, Kun Qian, Zhilong Zheng, Xiao Kong, Yichi Xu, **Xue Li**{: .me}, Yu Guan, Wenting Shen, Xin Zhang, Xiang Li, Zhibin Wang, Chengyuan Huang, Chao Wang, Ang Wang, Man Yuan, Siran Yang, Chen Tian, Ennan Zhai, Dennis Cai.\
+USENIX Symposium on Networked Systems Design and Implementation (**NSDI '27**{: .venue}).
+
 ## 2026
 
 Batched in Back: Characterizing and Optimizing Offline LLM Inference in Production with ACDC.*Corresponding Author*{: .badge .badge-corr}\

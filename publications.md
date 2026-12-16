@@ -53,7 +53,7 @@ Zhibin Wang, Zetao Hong, **Xue Li**{: .me}, Zibo Wang, Shipeng Li, Qingkai Meng,
 ACM International Symposium on High-Performance Parallel and Distributed Computing (**HPDC '26**{: .venue}).
 
 StriaTrace: Efficient Tracing and Diagnosis for Online LLM Inference.\
-Haonan Wu, Yanqing Chen, Kun Qian, **Xue Li**{: .me}, Erci Xu, Ennan Zhai, Wenyuan Yu, Jingren Zhou.\
+Haonan Wu, Yanqing Chen, Kun Qian, **Xue Li**{: .me}, Jingbo Xu, Erci Xu, Ennan Zhai, Wenyuan Yu, Guangtao Xue, Jingren Zhou.\
 USENIX Symposium on Operating Systems Design and Implementation (**OSDI '26**{: .venue}).
 
 Come Hell or Still Water: Alleviating Tail Latency in Cloud Block Store.\

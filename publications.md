@@ -18,6 +18,10 @@ Ananke: Performance and Power Modeling for Prefill-Decode Disaggregated LLM Serv
 Yan Zhang, **Xue Li**{: .me}, Kun Qian, Yuxing Xiang, Wenyuan Yu, Xin Jin.\
 ACM SIGPLAN Symposium on Principles and Practice of Parallel Programming (**PPoPP '27**{: .venue}).
 
+When Parallel Drafter Meets Parallel Speculative Decoding.\
+Fuliang Liu, **Xue Li**{: .me}, Kun Qian, Zhibin Wang, Wanchun Dou, Wenyuan Yu, Chen Tian.\
+The Fifteenth International Conference on Learning Representations (**ICLR '27**{: .venue}).
+
 Machaon: Efficient Link Error Diagnosis and Repair in LLM Training Data Centers.\
 Kun Qian, Zhilong Zheng, Yichi Xu, Liang Chen, **Xue Li**{: .me}, Cong Luo, Xiao Kong, Chunxiao Wang, Zhicheng Wang, Qi Zhou, Zihan Zhao, Erci Xu, Chao Wang, Ennan Zhai, Dennis Cai.\
 USENIX Symposium on Networked Systems Design and Implementation (**NSDI '27**{: .venue}).
